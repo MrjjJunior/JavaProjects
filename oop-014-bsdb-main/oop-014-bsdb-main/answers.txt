@@ -1,0 +1,55 @@
+DO NOT CHANGE THE FORMAT -- DO NOT CREATE A NEW txt file
+=== Question 1.1 ===
+#Answer below
+Building from a single machine may cause:
+When the single developer knows all the step that may cause problems
+in his abcents.
+He may installed dependencies on his PC that are not in the package
+code and that will cause problems in production because the production
+code doesn't have all the dependencies.
+
+Different operating systems
+This will cause the excuse of " It was working on my PC" while
+it wasn't tested on others.
+
+Taking time.
+Other developer may have to wait on him to finish so they can move on ti
+the next feature.
+
+Having to repeat steps of developer lifecycle manually everytime a developer pushes code
+
+
+Builds , test, package , deliver
+repeatable automated build will give automated feedback quicker.
+You will know if it work across every OS.
+it will allow for faster delivery because they don't have to wait
+on one developer.
+
+=== Question 1.2 ===
+#Answer below
+Packaging is making the whole application into a single file like a jar or zip.
+Deployment is releasing the application for use.
+
+compiled code may need external dependencies.
+
+
+=== Question 1.3 ===
+#Answer below
+pom.xml is a file that stores all needed dependencies of a project, it uses maven tool to build project
+and execute a specified in compiled code.
+Dependencies are external code/libraries that are developed to make a developers coding much easier so
+they can focus on their on goal. Example when you testing your application you don't need to make the
+software of testing you can use Junit dependencies because that would be a different task/goal of
+your software.
+
+They declared in the pom.xml because maven looks at the pom to automate the compilation and that automates
+the integration of the dependencies. so when you use maven the dependencies are already compiled with
+your code
+
+=== Question 1.4 ===
+#Answer below
+(a) 1.2.1
+(b) 2.2.0
+(c) 1.3.0
+
+
