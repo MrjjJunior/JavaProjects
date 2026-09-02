@@ -28,7 +28,8 @@ public class DatabaseSchema {
                     CREATE TABLE payments(
                         id INTEGER PRIMARY KEY , 
                         amount_cents INTEGER NOT NULL, method TEXT NOT NULL,
-                        customer_id INTEGER NOT NULL);
+                        customer_id INTEGER NOT NULL,
+                        FOREIGN KEY (customer_id) REFERENCES customers (id));
                     """);
         }
     }

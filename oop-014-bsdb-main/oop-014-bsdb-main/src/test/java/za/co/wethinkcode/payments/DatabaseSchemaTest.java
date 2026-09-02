@@ -59,10 +59,10 @@ class DatabaseSchemaTest {
         try (Statement statement = connection.createStatement();
              ResultSet resultSet = statement.executeQuery("PRAGMA foreign_key_list(payments)")) {
 
-//            assertTrue(resultSet.next(), "expected payments to declare a foreign key");
-//            assertEquals("customers", resultSet.getString("table"));
-//            assertEquals("customer_id", resultSet.getString("from"));
-//            assertEquals("id", resultSet.getString("to"));
+            assertTrue(resultSet.next(), "expected payments to declare a foreign key");
+            assertEquals("customers", resultSet.getString("table"));
+            assertEquals("customer_id", resultSet.getString("from"));
+            assertEquals("id", resultSet.getString("to"));
         }
     }
 
